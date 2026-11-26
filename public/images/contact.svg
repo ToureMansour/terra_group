@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration contact et collaboration">
+  <rect width="800" height="600" fill="#EDF1EC"/>
+  <g transform="translate(150 125)">
+    <rect width="500" height="330" rx="32" fill="#245A3A"/>
+    <rect x="42" y="45" width="260" height="22" rx="11" fill="#D6B878"/>
+    <rect x="42" y="105" width="380" height="18" rx="9" fill="#F3F0E7" opacity=".75"/>
+    <rect x="42" y="145" width="320" height="18" rx="9" fill="#F3F0E7" opacity=".5"/>
+    <rect x="42" y="215" width="180" height="70" rx="18" fill="#D6B878"/>
+    <rect x="245" y="215" width="180" height="70" rx="18" fill="#F3F0E7" opacity=".16"/>
+  </g>
+  <circle cx="620" cy="180" r="95" fill="#DCE7DD"/>
+  <path d="M585 180 l25 25 50-60" fill="none" stroke="#245A3A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

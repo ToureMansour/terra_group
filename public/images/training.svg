@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration formations et renforcement des capacités">
+  <rect width="800" height="600" fill="#E9EFE9"/>
+  <g transform="translate(145 110)">
+    <rect width="510" height="330" rx="30" fill="#34443A"/>
+    <rect x="42" y="45" width="280" height="24" rx="12" fill="#D6B878"/>
+    <rect x="42" y="105" width="390" height="18" rx="9" fill="#F3F0E7" opacity=".8"/>
+    <rect x="42" y="145" width="330" height="18" rx="9" fill="#F3F0E7" opacity=".55"/>
+    <rect x="42" y="210" width="220" height="80" rx="18" fill="#245A3A"/>
+    <rect x="285" y="210" width="165" height="80" rx="18" fill="#D6B878"/>
+  </g>
+  <g fill="#245A3A">
+    <circle cx="170" cy="510" r="22"/><circle cx="300" cy="510" r="22"/><circle cx="430" cy="510" r="22"/><circle cx="560" cy="510" r="22"/>
+  </g>
+  <g fill="#F3F0E7">
+    <circle cx="170" cy="500" r="8"/><circle cx="300" cy="500" r="8"/><circle cx="430" cy="500" r="8"/><circle cx="560" cy="500" r="8"/>
+  </g>
+</svg>

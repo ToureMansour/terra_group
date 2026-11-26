@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration communication graphique et création visuelle">
+  <rect width="800" height="600" fill="#F2EEE3"/>
+  <g transform="translate(130 80)">
+    <rect width="240" height="330" rx="24" fill="#245A3A" transform="rotate(-8 120 165)"/>
+    <rect width="240" height="330" rx="24" fill="#D6B878" transform="rotate(7 120 165)"/>
+    <rect width="240" height="330" rx="24" fill="#F8F5EC"/>
+    <circle cx="120" cy="125" r="48" fill="#245A3A"/>
+    <path d="M60 220 H180 M75 255 H165 M95 290 H145" stroke="#34443A" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g fill="#245A3A" opacity=".16">
+    <circle cx="610" cy="130" r="85"/><circle cx="540" cy="480" r="55"/>
+  </g>
+  <path d="M500 430 C560 370 650 460 710 390" fill="none" stroke="#D6B878" stroke-width="12" stroke-linecap="round"/>
+</svg>
